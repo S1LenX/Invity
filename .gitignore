@@ -1,0 +1,39 @@
+# ======================================================
+# Global ignores for root and all subdirectories
+# ======================================================
+
+# Ignore all environment files
+**/.env
+**/.env.*
+!**/.env.example    # (optional) keep env.example if you use it
+
+# Ignore node_modules in any folder
+**/node_modules/
+
+# Ignore package files in all directories
+**/package.json
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+
+# ======================================================
+# Logs and temporary files
+# ======================================================
+**/logs/
+**/*.log
+*.log
+
+# ======================================================
+# OS / Editor / IDE junk
+# ======================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================================================
+# Optional: build / dist folders
+# ======================================================
+**/dist/
+**/build/
+**/.cache/
